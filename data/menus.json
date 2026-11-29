@@ -4,11 +4,11 @@
       "source_url": "https://www.sel.cam.ac.uk/current-members/hall-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-11-28T04:43:22+00:00",
-      "content_hash": "4cb3b4c2928042ad",
+      "updated_at": "2026-11-29T03:43:39+00:00",
+      "content_hash": "ac1fc17944824718",
       "days": [
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "meals": [
             {
               "name": "Lunch",
@@ -24,7 +24,7 @@
                 },
                 {
                   "name": "Sides",
-                  "description": "Sausages, bacon, fried eggs, hash browns, mushrooms, baked beans, tomatoes, croissants, rolls, vegan Danish pastries, veggie sausages, vegan bacon, halal sausages, waffles",
+                  "description": "Sausages, bacon, fried eggs, hash browns, mushrooms, baked beans, tomatoes, black pudding, Danish pastries, croissants, rolls, pancakes, porridge, vegan Danish pastries, veggie sausages, vegan bacon, halal sausages",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -33,7 +33,7 @@
                 },
                 {
                   "name": "Sides",
-                  "description": "Special: Cheese and ham eggy bread",
+                  "description": "Special: American pancakes",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -48,7 +48,7 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Bean burger",
+                  "name": "Creamy veggie mince and mushroom pasta bake",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -60,7 +60,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Beef burger",
+                  "name": "Roast chicken with stuffing, gravy, cranberry sauce",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -69,7 +69,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Chicken Ragu",
+                  "name": "Chicken and vegetable pie",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -81,7 +81,7 @@
                 },
                 {
                   "name": "Sides",
-                  "description": "Herby potato wedges, pasta, sweetcorn, carrots",
+                  "description": "Chips, rice, roast vegetables, roast potatoes, broccoli",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -4068,17 +4068,17 @@
       "source_url": "https://www.jesus.cam.ac.uk/college/life-jesus/food-and-drink/cafeteria-lunch-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-11-28T04:43:22+00:00",
-      "content_hash": "2c71902d7741c34c",
+      "updated_at": "2026-11-29T03:43:39+00:00",
+      "content_hash": "18c687cb8079cf5b",
       "days": [
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "meals": [
             {
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Spicy three bean burger",
+                  "name": "Couscous wellington with veg and vegan gravy",
                   "description": null,
                   "category": "Vegan dish",
                   "price": {
@@ -4092,14 +4092,13 @@
                     "vegetarian"
                   ],
                   "allergens": [
-                    "celery",
                     "gluten",
-                    "mustard",
+                    "soya",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Southern fried chicken",
+                  "name": "C",
                   "description": null,
                   "category": "Main course",
                   "price": {
@@ -4108,17 +4107,13 @@
                   },
                   "price_text": "£4.00",
                   "dietary": [
+                    "gluten-free",
                     "halal"
                   ],
-                  "allergens": [
-                    "celery",
-                    "gluten",
-                    "soya",
-                    "sulphites"
-                  ]
+                  "allergens": []
                 },
                 {
-                  "name": "Chef choice pasta",
+                  "name": "Chef choice of pizza",
                   "description": null,
                   "category": "Pizza/Pasta/Jacket potato of the day",
                   "price": {
@@ -4147,7 +4142,26 @@
                   "allergens": []
                 },
                 {
-                  "name": "Corn on the cob",
+                  "name": "Cauliflower Cheese",
+                  "description": null,
+                  "category": "Side",
+                  "price": {
+                    "amount": 1.1,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£1.10",
+                  "dietary": [
+                    "halal",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast Potatoes",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -4157,45 +4171,31 @@
                   "price_text": "£1.10",
                   "dietary": [
                     "gluten-free",
-                    "halal",
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": []
-                },
-                {
-                  "name": "Green peas",
-                  "description": null,
-                  "category": "Side",
-                  "price": {
-                    "amount": 1.1,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£1.10",
-                  "dietary": [
-                    "gluten-free",
-                    "halal",
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": []
-                },
-                {
-                  "name": "Stealth fries",
-                  "description": null,
-                  "category": "Side",
-                  "price": {
-                    "amount": 1.1,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£1.10",
-                  "dietary": [
                     "halal",
                     "vegan",
                     "vegetarian"
                   ],
                   "allergens": [
-                    "gluten"
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast root vegetable",
+                  "description": null,
+                  "category": "Side",
+                  "price": {
+                    "amount": 1.1,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£1.10",
+                  "dietary": [
+                    "gluten-free",
+                    "halal",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "sulphites"
                   ]
                 },
                 {
@@ -4222,32 +4222,113 @@
       "source_url": "https://menu.joh.cam/today",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-11-28T04:43:22+00:00",
-      "content_hash": "8d4a42dde05334e1",
+      "updated_at": "2026-11-29T03:43:39+00:00",
+      "content_hash": "22fb15fe84993ce6",
       "days": [
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "meals": [
             {
-              "name": "Brunch",
+              "name": "Lunch",
               "items": [
                 {
-                  "name": "Pancake and Waffles Station with a Selection of Toppings and Sauces",
+                  "name": "Cream of parsnip and celeriac soup",
+                  "description": null,
+                  "category": "Starter",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "celery",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Goats cheese and beetroot lattice, beetroot chutney, balsamic gravy",
                   "description": null,
                   "category": "Mains",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "milk"
+                  ]
+                },
+                {
+                  "name": "Black bean, corn and quinoa quesadilla, tomato and coriander salsa",
+                  "description": null,
+                  "category": "Mains",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast loin of pork, apple sauce, crackling and gravy",
+                  "description": null,
+                  "category": "Mains",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "celery",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast new potato",
+                  "description": null,
+                  "category": "Sides",
                   "price": null,
                   "price_text": null,
                   "dietary": [],
                   "allergens": []
                 },
                 {
-                  "name": "Full English Breakfast Sausage, Bacon, Baked Beans, Hash Browns, Mushrooms, Fried Eggs, grilled tomato, black pudding, scrambled egg, veggie grill",
+                  "name": "Broccoli cheese",
                   "description": null,
-                  "category": "Mains",
+                  "category": "Sides",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "milk"
+                  ]
+                },
+                {
+                  "name": "Panaché of vegetables",
+                  "description": null,
+                  "category": "Sides",
                   "price": null,
                   "price_text": null,
                   "dietary": [],
                   "allergens": []
+                },
+                {
+                  "name": "Steamed apple, maple and pecan sponge with custard",
+                  "description": null,
+                  "category": "Dessert",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "eggs",
+                    "gluten",
+                    "milk",
+                    "nuts"
+                  ]
                 }
               ],
               "service": null,
@@ -4261,11 +4342,11 @@
       "source_url": "https://www.robinson.cam.ac.uk/college-life/garden-restaurant-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-11-28T04:43:22+00:00",
-      "content_hash": "33eb1cc479a2c871",
+      "updated_at": "2026-11-29T03:43:39+00:00",
+      "content_hash": "c9217ada38a1d001",
       "days": [
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "meals": [
             {
               "name": "Lunch",
@@ -4287,7 +4368,7 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Red Brick cafe Evening food 6.00-7.00pm",
+                  "name": "Red Brick Cafe Evening food 6.00-7.00pm",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -4296,7 +4377,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "BBQ Portobello mushroom, aubergine and cheese burger in a white floured bap",
+                  "name": "Mushroom and leek stroganoff *CONTAINS ALCOHOL*",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -4305,26 +4386,28 @@
                     "vegetarian"
                   ],
                   "allergens": [
+                    "celery",
                     "gluten",
                     "milk",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "BBQ chicken, bacon and cheese burger in a a white floured bap",
+                  "name": "Turkey and mushroom stroganoff *CONTAINS ALCOHOL*",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
                   "price_text": null,
                   "dietary": [],
                   "allergens": [
+                    "celery",
                     "gluten",
                     "milk",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Both served with green and tomato salad and chips £5.10 / £5.65",
+                  "name": "Both served with a selection of vegetables and rice £5.10 / £5.65",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -4489,197 +4572,11 @@
     },
     "corpus": {
       "source_url": "https://www.corpus.cam.ac.uk/foodmenu/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: no menu date on page",
       "updated_at": "2026-11-28T04:43:22+00:00",
       "content_hash": "1b150e69267b2b4c",
-      "days": [
-        {
-          "date": "2026-11-28",
-          "meals": [
-            {
-              "name": "Lunch",
-              "items": [
-                {
-                  "name": "Vegan sausage",
-                  "description": null,
-                  "category": "Plant Based",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "gluten",
-                    "soya",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Roasted tomato.",
-                  "description": null,
-                  "category": "Plant Based",
-                  "price": {
-                    "amount": 0.29,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.29",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Roasted mushroom",
-                  "description": null,
-                  "category": "Plant Based",
-                  "price": {
-                    "amount": 0.57,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.57",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Scrambled eggs",
-                  "description": null,
-                  "category": "Vegetarian",
-                  "price": {
-                    "amount": 0.57,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.57",
-                  "dietary": [
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "eggs",
-                    "milk"
-                  ]
-                },
-                {
-                  "name": "Hash browns (Breakfast /Brunch)",
-                  "description": null,
-                  "category": "Vegetarian",
-                  "price": {
-                    "amount": 0.38,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.38",
-                  "dietary": [
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "gluten"
-                  ]
-                },
-                {
-                  "name": "Fried egg",
-                  "description": null,
-                  "category": "Vegetarian",
-                  "price": {
-                    "amount": 0.57,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.57",
-                  "dietary": [
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "eggs"
-                  ]
-                },
-                {
-                  "name": "Breakfast sausage",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten"
-                  ]
-                },
-                {
-                  "name": "Smoked back bacon",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Black pudding",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten"
-                  ]
-                },
-                {
-                  "name": "Halal chicken sausage",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.73,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.73",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Baked beans",
-                  "description": null,
-                  "category": "Side dish",
-                  "price": {
-                    "amount": 0.57,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.57",
-                  "dietary": [],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                }
-              ],
-              "service": null,
-              "note": null
-            }
-          ]
-        }
-      ]
+      "days": []
     },
     "trinity": {
       "source_url": "https://www.trin.cam.ac.uk/download/hall-menu-this-week/",
