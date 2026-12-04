@@ -84,8 +84,8 @@
     },
     "newnham": {
       "source_url": "https://newn.cam.ac.uk/todays-menu",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: no .menu-day-container on page",
       "updated_at": "2026-12-04T05:52:08+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
