@@ -56,8 +56,8 @@
     },
     "darwin": {
       "source_url": "https://www.darwin.cam.ac.uk/dine/weekly-menu/",
-      "status": "error",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.darwin.cam.ac.uk', port=443): Max retries exceeded with url: /dine/weekly-menu/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.darwin.cam.ac.uk', port=443) at 0x7f6d975aaf00>, 'Connection to www.darwin.cam.ac.uk timed out. (connect timeout=20)'))",
+      "status": "ok",
+      "error": null,
       "updated_at": "2026-12-05T04:19:21+00:00",
       "content_hash": "d165454c96e2cad7",
       "days": [
