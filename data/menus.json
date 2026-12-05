@@ -6045,17 +6045,17 @@
       "source_url": "https://sway.cloud.microsoft/b7Zz74Q2g96EIhE9",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-02T00:20:46+00:00",
-      "content_hash": "8570682d28a19b79",
+      "updated_at": "2026-12-05T14:41:53+00:00",
+      "content_hash": "96370390095b7ac2",
       "days": [
         {
-          "date": "2026-12-03",
+          "date": "2026-12-07",
           "meals": [
             {
               "name": "Lunch",
               "items": [
                 {
-                  "name": "Curried Butternut & Lentil Soup",
+                  "name": "Creamy Pumpkin & Cinnamon Spiced Soup",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6068,7 +6068,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Pulled Beef & Pork Chilli, Nachos, Guacamole, Salsa & Sour Cream - MC Gluten",
+                  "name": "Beef & Lentil Lasagne, Cheesey Garlic Bread, Green Salad & Balsamic Dressing",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6077,8 +6077,8 @@
                   "allergens": []
                 },
                 {
-                  "name": "Pulled Jackfruit Chilli, Nachos, Guacamole, Salsa & Sour Cream",
-                  "description": "PB Available; MC Gluten",
+                  "name": "Mushroom Lasagne Cheesey Garlic Bread, Green Salad & Balsamic Dressing",
+                  "description": null,
                   "category": null,
                   "price": null,
                   "price_text": null,
@@ -6086,7 +6086,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Malva Pudding, Custard",
+                  "name": "Caramelised White Chocolate & Rum Soaked Fruit Pannacotta",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6102,7 +6102,7 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Curried Butternut & Lentil Soup",
+                  "name": "Creamy Pumpkin & Cinnamon Spiced Soup",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6115,7 +6115,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Paneer Palak, Steamed Rice, Garlic Naan Bread, Mango Chutney & Pickles",
+                  "name": "Chicken, Chorizo & Potato Bake, Steamed Greens",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6124,19 +6124,16 @@
                   "allergens": []
                 },
                 {
-                  "name": "Parippu Curry, Steamed Rice, Garlic Naan Bread, Mango Chutney & Pickles",
+                  "name": "Plant Based Chicken, Chorizo & Potato Bake, Steamed Greens",
                   "description": null,
                   "category": null,
                   "price": null,
                   "price_text": null,
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
+                  "dietary": [],
                   "allergens": []
                 },
                 {
-                  "name": "Malva Pudding, Custard",
+                  "name": "Caramelised White Chocolate & Rum Soaked Fruit Pannacotta",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6151,13 +6148,13 @@
           ]
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-08",
           "meals": [
             {
               "name": "Lunch",
               "items": [
                 {
-                  "name": "Roasted Cauliflower Laksa Soup",
+                  "name": "Spiced Red Lentil Cocont Soup",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6170,7 +6167,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Battered Haddock, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare & Lemon",
+                  "name": "Harissa Pulled Pork Borek, Savoury Rice & Tomato Salad & Yoghurt",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6179,7 +6176,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Battered Banana Blossom, Chips, Baked Beans, Mushy Peas, Curry Sauce, Tartare & Lemon",
+                  "name": "Spiced Dahl Borek Savoury Rice, Tomato Salad & Yoghurt",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -6191,7 +6188,340 @@
                   "allergens": []
                 },
                 {
-                  "name": "Steamed Syurp Pudding, Cream",
+                  "name": "Orange & Chocolate Pudding",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                }
+              ],
+              "service": null,
+              "note": null
+            },
+            {
+              "name": "Dinner",
+              "items": [
+                {
+                  "name": "Spiced Red Lentil Cocont Soup",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Sweet & Sour Crispy Tofu, Sesame Noodles, Herb Salad, Crispy Noodles & Chilli",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Sweet & Sour Mushroom, Sesame Noodles, Herb Salad, Crispy Noodles & Chilli",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Orange & Chocolate Pudding",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                }
+              ],
+              "service": null,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "meals": [
+            {
+              "name": "Lunch",
+              "items": [
+                {
+                  "name": "Celeriac & Parsnip Soup",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Chicken & Mushroom Pot Pie, Mashed Potato, Glazed Carrots & Garden Peas",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Cheese, Leek & Chickpea Pie Mashed Potato, Glazed Carrots & Garden Peas",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Chia Tiramisu Pudding Pots",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                }
+              ],
+              "service": null,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "meals": [
+            {
+              "name": "Lunch",
+              "items": [
+                {
+                  "name": "Braised Cabbage & White Bean Soup",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Seafood Risotto, Caramelised Red Onion & Rocket Salad",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Roasted Butternut & Sage Risotto, Caramelised Red Onion & Rocket Salad",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Cranberry & Apple Crumble, Orange & Ginger Custard",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "DINNER - Danish Christmas",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Sødsuppe (Danish Holiday Fruit Soup)",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Flæskesteg med Rødkål, Brunde Kartofler (Roast Pork , Caramelised Potatoes & Braised Red Cabbage)",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Roasted Beetroot Wellington Caramelised Potatoes & Braised Red Cabbage)",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Risalamande",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                }
+              ],
+              "service": null,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "meals": [
+            {
+              "name": "Lunch",
+              "items": [
+                {
+                  "name": "Festive Root Vegetable Soup",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Lemon, Dill Salmon & Prawn Fish Pie, Mashed Potato, Steamed Graden Greens",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Roasted Crown Prince, Butter Bean Pie, Mashed Potato, Steamed Graden Greens",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Millionaires Shortbread",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                }
+              ],
+              "service": null,
+              "note": null
+            },
+            {
+              "name": "Dinner",
+              "items": [
+                {
+                  "name": "Festive Root Vegetable Soup",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "gluten-free",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Halal Butter Chicken Mac N Cheese, Chopped Green Salad",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Plant Based Chicken Chicken Mac N Cheese, Chopped Green Salad",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": []
+                },
+                {
+                  "name": "Millionaires Shortbread",
                   "description": null,
                   "category": null,
                   "price": null,
