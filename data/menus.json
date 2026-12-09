@@ -4,17 +4,35 @@
       "source_url": "https://www.sel.cam.ac.uk/current-members/hall-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-08T03:29:58+00:00",
-      "content_hash": "c0ba5d0993c5faa5",
+      "updated_at": "2026-12-09T00:40:28+00:00",
+      "content_hash": "4d18eec8b1bae35b",
       "days": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "meals": [
             {
               "name": "Lunch",
               "items": [
                 {
-                  "name": "Sweet and sour pork with mixed peppers and",
+                  "name": "Butter chicken curry",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Slow roasted pork spare ribs",
+                  "description": null,
+                  "category": null,
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Mushroom and veggie mince pasta",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -24,55 +42,7 @@
                 },
                 {
                   "name": "Sides",
-                  "description": "noodles",
-                  "category": "Sides",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Thai green veg and tofu curry",
-                  "description": null,
-                  "category": null,
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": []
-                },
-                {
-                  "name": "Salmon and dill fishcakes with lemon and tartar",
-                  "description": null,
-                  "category": null,
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Sides",
-                  "description": "sauce",
-                  "category": "Sides",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Sides",
-                  "description": "Chips, garlic roasted new potatoes, pilaf rice,",
-                  "category": "Sides",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Sides",
-                  "description": "peas, broccoli",
+                  "description": "Fries, Bombay potatoes, brown rice, green vegetable medley, carrots",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -87,16 +57,18 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Piri piri chicken with red slaw",
+                  "name": "Chicken Fricassee",
                   "description": null,
                   "category": null,
                   "price": null,
                   "price_text": null,
-                  "dietary": [],
+                  "dietary": [
+                    "halal"
+                  ],
                   "allergens": []
                 },
                 {
-                  "name": "Mac and cheese",
+                  "name": "Cauliflower and butterbean bake",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -109,16 +81,7 @@
                 },
                 {
                   "name": "Sides",
-                  "description": "Fries, rice, Delmonico potatoes, green beans, roasted",
-                  "category": "Sides",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Sides",
-                  "description": "cauliflower",
+                  "description": "Chips, mashed potatoes, brown rice, green beans, mixed vegetables",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -137,111 +100,9 @@
       "source_url": "https://newn.cam.ac.uk/todays-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-08T10:00:59+00:00",
-      "content_hash": "465b3072f88ea77b",
-      "days": [
-        {
-          "date": "2026-12-08",
-          "meals": [
-            {
-              "name": "Lunch",
-              "items": [
-                {
-                  "name": "Celeriac & Parsnip Soup",
-                  "description": "£1.50 with a Newnham card",
-                  "category": null,
-                  "price": {
-                    "amount": 2.0,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£2.00",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "celery",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Onion Bhaji with Salsa",
-                  "description": "£3.60 with a Newnham card",
-                  "category": null,
-                  "price": {
-                    "amount": 4.79,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£4.79",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Homemade Fishcake with Curry Sauce",
-                  "description": "£4.00 with a Newnham card",
-                  "category": null,
-                  "price": {
-                    "amount": 5.32,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£5.32",
-                  "dietary": [],
-                  "allergens": [
-                    "eggs",
-                    "fish",
-                    "gluten",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Turkey & Ham Pie",
-                  "description": "£4.00 with a Newnham card",
-                  "category": null,
-                  "price": {
-                    "amount": 5.32,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£5.32",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten",
-                    "milk",
-                    "soya"
-                  ]
-                },
-                {
-                  "name": "Rocky Road",
-                  "description": "Gluten, Soya; Contains: Beef Gelatine; £1.90 with a Newnham card",
-                  "category": null,
-                  "price": {
-                    "amount": 2.53,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£2.53",
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Hot Meal Deal",
-                  "description": "Vegan/Vegetarian + 1 Side £4.50 (Non-Members £6.00); Meat/Fish + 1 Side £4.90 (Non-Members £6.52); Extra Side £0.75 (Non-Members £1.00)",
-                  "category": null,
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                }
-              ],
-              "service": null,
-              "note": null
-            }
-          ]
-        }
-      ]
+      "updated_at": "2026-12-09T00:40:28+00:00",
+      "content_hash": "4f53cda18c2baa0c",
+      "days": []
     },
     "darwin": {
       "source_url": "https://www.darwin.cam.ac.uk/dine/weekly-menu/",
@@ -4700,11 +4561,11 @@
       "source_url": "https://www.jesus.cam.ac.uk/college/life-jesus/food-and-drink/cafeteria-lunch-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-08T03:29:58+00:00",
-      "content_hash": "cdd89b3e97a33d94",
+      "updated_at": "2026-12-09T00:40:28+00:00",
+      "content_hash": "76e4d75270af10f7",
       "days": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "meals": [
             {
               "name": "Lunch",
@@ -4749,7 +4610,7 @@
                   ]
                 },
                 {
-                  "name": "Italian aubergine, tomato & lentil bake with herb crumb",
+                  "name": "Red lentil and root vegetable wellington with vegan gravy",
                   "description": null,
                   "category": "Vegan dish",
                   "price": {
@@ -4763,13 +4624,13 @@
                     "vegetarian"
                   ],
                   "allergens": [
-                    "celery",
                     "gluten",
+                    "soya",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Italian chicken parmigiana",
+                  "name": "Herb-roasted chicken with sage & onion stuffing and gravy",
                   "description": null,
                   "category": "Main course",
                   "price": {
@@ -4781,12 +4642,14 @@
                     "halal"
                   ],
                   "allergens": [
+                    "celery",
+                    "gluten",
                     "milk",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Korean-style sticky pork ribs with sesame",
+                  "name": "Traditional roast pork with crackling & apple sauce and gravy",
                   "description": null,
                   "category": "Main course",
                   "price": {
@@ -4794,16 +4657,16 @@
                     "currency": "GBP"
                   },
                   "price_text": "£4.00",
-                  "dietary": [],
+                  "dietary": [
+                    "gluten-free"
+                  ],
                   "allergens": [
-                    "gluten",
-                    "sesame",
-                    "soya",
+                    "celery",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Creamy mushroom penne",
+                  "name": "Ham & Mushroom pizza",
                   "description": null,
                   "category": "Pizza/Pasta/Jacket potato of the day",
                   "price": {
@@ -4811,10 +4674,7 @@
                     "currency": "GBP"
                   },
                   "price_text": "£2.90",
-                  "dietary": [
-                    "halal",
-                    "vegetarian"
-                  ],
+                  "dietary": [],
                   "allergens": [
                     "gluten",
                     "milk",
@@ -4839,7 +4699,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Salami pizza",
+                  "name": "Tomato Basil & Mozzarella Pasta Bake",
                   "description": null,
                   "category": "Pizza/Pasta/Jacket potato of the day",
                   "price": {
@@ -4852,13 +4712,33 @@
                     "vegetarian"
                   ],
                   "allergens": [
+                    "celery",
                     "gluten",
                     "milk",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Potato wedges with spring onion and sweet chilli sauce",
+                  "name": "Cauliflower Cheese",
+                  "description": null,
+                  "category": "Side",
+                  "price": {
+                    "amount": 1.1,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£1.10",
+                  "dietary": [
+                    "halal",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast Potatoes",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -4877,7 +4757,7 @@
                   ]
                 },
                 {
-                  "name": "Roast Mediterranean vegetables",
+                  "name": "Roast root vegetables",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -4896,7 +4776,7 @@
                   ]
                 },
                 {
-                  "name": "Steamed Broccoli",
+                  "name": "Steamed green beans",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -4913,7 +4793,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Chocolate tart with cream",
+                  "name": "Pear & Blackcurrant Crumble & custard",
                   "description": null,
                   "category": "Dessert",
                   "price": {
@@ -4926,10 +4806,9 @@
                     "vegetarian"
                   ],
                   "allergens": [
-                    "eggs",
                     "gluten",
                     "milk",
-                    "soya"
+                    "sulphites"
                   ]
                 }
               ],
@@ -4940,7 +4819,7 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Curried butternut squash soup",
+                  "name": "Parsnip soup",
                   "description": null,
                   "category": "Soup",
                   "price": {
@@ -4956,19 +4835,18 @@
                   ],
                   "allergens": [
                     "celery",
-                    "mustard",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Quorn and mushroom pie",
+                  "name": "Vegan sausage hot dog with crispy onionage",
                   "description": null,
                   "category": "Vegan dish",
                   "price": {
-                    "amount": 3.3,
+                    "amount": 4.0,
                     "currency": "GBP"
                   },
-                  "price_text": "£3.30",
+                  "price_text": "£4.00",
                   "dietary": [
                     "halal",
                     "vegan",
@@ -4981,7 +4859,7 @@
                   ]
                 },
                 {
-                  "name": "Turkey cottage pie",
+                  "name": "Jumbo sausage hot dog with crispy onion",
                   "description": null,
                   "category": "Main course",
                   "price": {
@@ -4989,27 +4867,12 @@
                     "currency": "GBP"
                   },
                   "price_text": "£4.00",
-                  "dietary": [
-                    "gluten-free",
-                    "halal"
-                  ],
+                  "dietary": [],
                   "allergens": [
-                    "celery",
-                    "mustard",
+                    "gluten",
+                    "soya",
                     "sulphites"
                   ]
-                },
-                {
-                  "name": "Chef choice pasta",
-                  "description": null,
-                  "category": "Pizza/Pasta/Jacket potato of the day",
-                  "price": {
-                    "amount": 2.9,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£2.90",
-                  "dietary": [],
-                  "allergens": []
                 },
                 {
                   "name": "Jacket potato with toppings",
@@ -5029,7 +4892,45 @@
                   "allergens": []
                 },
                 {
-                  "name": "Roasted root vegetables",
+                  "name": "Vegetable bbq pizza",
+                  "description": null,
+                  "category": "Pizza/Pasta/Jacket potato of the day",
+                  "price": {
+                    "amount": 2.9,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£2.90",
+                  "dietary": [
+                    "halal",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Creamy spring onion mash potato",
+                  "description": null,
+                  "category": "Side",
+                  "price": {
+                    "amount": 1.1,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£1.10",
+                  "dietary": [
+                    "gluten-free",
+                    "halal",
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Steamed rice",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -5046,7 +4947,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Steamed green peas",
+                  "name": "Vichy carrots",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -5060,10 +4961,12 @@
                     "vegan",
                     "vegetarian"
                   ],
-                  "allergens": []
+                  "allergens": [
+                    "sulphites"
+                  ]
                 },
                 {
-                  "name": "Sticky ginger & pear pudding with toffee sauce",
+                  "name": "Pear & Blackcurrant Crumble & custard",
                   "description": null,
                   "category": "Dessert",
                   "price": {
@@ -5079,7 +4982,7 @@
                     "eggs",
                     "gluten",
                     "milk",
-                    "sulphites"
+                    "soya"
                   ]
                 }
               ],
@@ -5094,98 +4997,80 @@
       "source_url": "https://menu.joh.cam/today",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-08T03:29:58+00:00",
-      "content_hash": "56adbfeabad7b52a",
+      "updated_at": "2026-12-09T00:40:28+00:00",
+      "content_hash": "0e7e68295ebbcf61",
       "days": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "meals": [
             {
               "name": "Lunch",
               "items": [
                 {
-                  "name": "Root vegetable and sweet potato potage, speckled lentils",
+                  "name": "Cream of tomato and basil soup",
                   "description": null,
                   "category": "Starter",
                   "price": null,
                   "price_text": null,
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
+                  "dietary": [],
                   "allergens": [
                     "celery",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Potato, chickpea and turmeric fritters, green chilli and miso yoghurt",
+                  "name": "Breast and braised leg of turkey, date stuffing, pigs in blankets",
                   "description": null,
                   "category": "Mains",
                   "price": null,
                   "price_text": null,
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
+                  "dietary": [],
                   "allergens": [
-                    "soya",
+                    "celery",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Smoky Spanish braised butterbeans with baked egg, black cabbage and sage",
+                  "name": "Glazed gammon",
                   "description": null,
                   "category": "Mains",
                   "price": null,
                   "price_text": null,
-                  "dietary": [
-                    "vegetarian"
-                  ],
+                  "dietary": [],
                   "allergens": [
-                    "celery",
-                    "eggs",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Chicken breast au poivre with steeped red onion and fennel",
-                  "description": null,
-                  "category": "Mains",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [
-                    "halal"
-                  ],
-                  "allergens": [
-                    "celery",
-                    "milk",
                     "mustard",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Roast new potatoes with lemon and parsley",
+                  "name": "Root vegetable and quinoa wellington, roast potato, brussel sprouts, Pommery mustard jus",
                   "description": null,
-                  "category": "Sides",
+                  "category": "Mains",
                   "price": null,
                   "price_text": null,
-                  "dietary": [],
-                  "allergens": []
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "mustard",
+                    "sulphites"
+                  ]
                 },
                 {
-                  "name": "Corn-on-the-cobs with herb butter",
+                  "name": "Roast potatoes",
                   "description": null,
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
                   "dietary": [],
                   "allergens": [
-                    "milk"
+                    "sulphites"
                   ]
                 },
                 {
-                  "name": "Roast peppers and onions",
+                  "name": "Roast carrots and parsnips",
                   "description": null,
                   "category": "Sides",
                   "price": null,
@@ -5194,7 +5079,16 @@
                   "allergens": []
                 },
                 {
-                  "name": "Apple and Blackberry Crumble with Custard",
+                  "name": "Brussel sprouts",
+                  "description": null,
+                  "category": "Sides",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Christmas pudding with brandy sauce or clotted cream",
                   "description": null,
                   "category": "Dessert",
                   "price": null,
@@ -5202,7 +5096,8 @@
                   "dietary": [],
                   "allergens": [
                     "gluten",
-                    "milk"
+                    "milk",
+                    "sulphites"
                   ]
                 }
               ],
@@ -5217,17 +5112,17 @@
       "source_url": "https://www.robinson.cam.ac.uk/college-life/garden-restaurant-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-08T03:29:58+00:00",
-      "content_hash": "a4122a63e996383f",
+      "updated_at": "2026-12-09T00:40:28+00:00",
+      "content_hash": "b6997ba81ea63d53",
       "days": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "meals": [
             {
               "name": "Lunch",
               "items": [
                 {
-                  "name": "Mediterranean vegetable and houmous wellington with mozzarella and a spicy tomato sauce £3.41 / £4.46",
+                  "name": "Mexican vegetable and aubergine Aztec pie with mozzarella £3.41 / £4.46",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -5236,14 +5131,22 @@
                     "vegetarian"
                   ],
                   "allergens": [
-                    "eggs",
                     "gluten",
                     "milk",
-                    "sesame"
+                    "sulphites"
                   ]
                 },
                 {
-                  "name": "Minted shepherds pie with herb mash and gravy £3.78 / £4.83",
+                  "name": "Griddled bacon chop £3.78 / £4.83",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": []
+                },
+                {
+                  "name": "Thai chicken curry with sticky jasmine rice £3.78 / £4.83",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -5251,21 +5154,8 @@
                   "dietary": [],
                   "allergens": [
                     "celery",
-                    "gluten",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Chicken, turkey and bacon stroganoff with spinach rice *CONTAINS ALCOHOL* £3.78 / £4.83",
-                  "description": null,
-                  "category": "Main Courses",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": [
-                    "celery",
-                    "milk",
-                    "sulphites"
+                    "sesame",
+                    "soya"
                   ]
                 }
               ],
@@ -5276,7 +5166,7 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Red Brick Cafe Bar Food 6.00-7.00pm",
+                  "name": "Red Brick Cafe Food 6.00-7.00pm",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -5285,23 +5175,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Breaded Halloumi with katsu curry sauce",
-                  "description": null,
-                  "category": "Main Courses",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "celery",
-                    "mustard",
-                    "sesame",
-                    "soya"
-                  ]
-                },
-                {
-                  "name": "Breaded butterfly chicken with katsu curry sauce",
+                  "name": "Quorn sausages in onion and mushroom gravy",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -5309,13 +5183,25 @@
                   "dietary": [],
                   "allergens": [
                     "celery",
-                    "mustard",
-                    "sesame",
+                    "gluten",
                     "soya"
                   ]
                 },
                 {
-                  "name": "Both served with coriander and coconut jasmine rice £5.10 / £5.65",
+                  "name": "Cumberland sausages in a onion and mushroom gravy",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "celery",
+                    "gluten",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Both served with creamy mash potato £5.10 / £5.65",
                   "description": null,
                   "category": "Main Courses",
                   "price": null,
@@ -5323,7 +5209,9 @@
                   "dietary": [
                     "vegetarian"
                   ],
-                  "allergens": []
+                  "allergens": [
+                    "milk"
+                  ]
                 }
               ],
               "service": null,
@@ -5494,186 +5382,127 @@
       "source_url": "https://www.corpus.cam.ac.uk/foodmenu/",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-08T03:29:58+00:00",
-      "content_hash": "b0046969c423153d",
+      "updated_at": "2026-12-09T00:40:28+00:00",
+      "content_hash": "ca56e1ae503756a5",
       "days": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "meals": [
             {
-              "name": "Breakfast",
+              "name": "Lunch",
               "items": [
                 {
-                  "name": "Vegan sausage",
+                  "name": "Roasted sweet potato and spinach tagine with aromatic quinoa",
                   "description": null,
                   "category": "Plant Based",
                   "price": {
-                    "amount": 0.68,
+                    "amount": 2.9,
                     "currency": "GBP"
                   },
-                  "price_text": "£0.68",
+                  "price_text": "£2.90",
                   "dietary": [
                     "vegan",
                     "vegetarian"
                   ],
                   "allergens": [
-                    "gluten",
-                    "soya",
+                    "celery",
+                    "mustard",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Roasted tomato.",
-                  "description": null,
-                  "category": "Plant Based",
-                  "price": {
-                    "amount": 0.29,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.29",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Roasted mushroom",
-                  "description": null,
-                  "category": "Plant Based",
-                  "price": {
-                    "amount": 0.57,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.57",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Scrambled eggs",
+                  "name": "Leek, potato and swede pie in creamy mustard sauce",
                   "description": null,
                   "category": "Vegetarian",
                   "price": {
-                    "amount": 0.57,
+                    "amount": 3.0,
                     "currency": "GBP"
                   },
-                  "price_text": "£0.57",
+                  "price_text": "£3.00",
                   "dietary": [
                     "vegetarian"
                   ],
                   "allergens": [
+                    "celery",
+                    "gluten",
+                    "milk",
+                    "mustard",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Deep fried scampi with lemon and garlic mayo on the side",
+                  "description": null,
+                  "category": "Meat/Fish",
+                  "price": {
+                    "amount": 3.6,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£3.60",
+                  "dietary": [],
+                  "allergens": [
+                    "crustaceans",
                     "eggs",
-                    "milk"
-                  ]
-                },
-                {
-                  "name": "Hash browns (Breakfast /Brunch)",
-                  "description": null,
-                  "category": "Vegetarian",
-                  "price": {
-                    "amount": 0.38,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.38",
-                  "dietary": [
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "gluten"
-                  ]
-                },
-                {
-                  "name": "Fried egg",
-                  "description": null,
-                  "category": "Vegetarian",
-                  "price": {
-                    "amount": 0.57,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.57",
-                  "dietary": [
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "eggs"
-                  ]
-                },
-                {
-                  "name": "Black pudding",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten"
-                  ]
-                },
-                {
-                  "name": "Halal chicken sausage",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.73,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.73",
-                  "dietary": [],
-                  "allergens": [
                     "gluten",
-                    "sulphites"
+                    "mustard"
                   ]
                 },
                 {
-                  "name": "Breakfast sausage",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten"
-                  ]
-                },
-                {
-                  "name": "Smoked back bacon",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 0.68,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.68",
-                  "dietary": [],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Baked beans",
+                  "name": "Green beans with house dressing",
                   "description": null,
                   "category": "Side dish",
                   "price": {
-                    "amount": 0.57,
+                    "amount": 0.95,
                     "currency": "GBP"
                   },
-                  "price_text": "£0.57",
+                  "price_text": "£0.95",
                   "dietary": [],
                   "allergens": [
                     "sulphites"
+                  ]
+                },
+                {
+                  "name": "Skin on fries",
+                  "description": null,
+                  "category": "Side dish",
+                  "price": {
+                    "amount": 0.95,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£0.95",
+                  "dietary": [],
+                  "allergens": [
+                    "gluten"
+                  ]
+                },
+                {
+                  "name": "Garden peas with lemon dressing",
+                  "description": null,
+                  "category": "Side dish",
+                  "price": {
+                    "amount": 0.95,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£0.95",
+                  "dietary": [],
+                  "allergens": [
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Pumpkin spice cake with salted caramel sauce",
+                  "description": null,
+                  "category": "Hot dessert",
+                  "price": {
+                    "amount": 1.55,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£1.55",
+                  "dietary": [],
+                  "allergens": [
+                    "eggs",
+                    "gluten",
+                    "milk"
                   ]
                 }
               ],
@@ -5681,10 +5510,10 @@
               "note": null
             },
             {
-              "name": "Lunch",
+              "name": "Dinner",
               "items": [
                 {
-                  "name": "Oven baked tofu shaksuka with roasted tomato sauce and olives",
+                  "name": "Chilli sin carne with vegan mince",
                   "description": null,
                   "category": "Plant Based",
                   "price": {
@@ -5703,7 +5532,7 @@
                   ]
                 },
                 {
-                  "name": "Calzone margarita",
+                  "name": "Creamy gnocchi pasta with blue cheese and spinach",
                   "description": null,
                   "category": "Vegetarian",
                   "price": {
@@ -5721,7 +5550,7 @@
                   ]
                 },
                 {
-                  "name": "Chicken \"alla pizzaiola\"",
+                  "name": "Classic chilli con carne",
                   "description": null,
                   "category": "Meat/Fish",
                   "price": {
@@ -5732,26 +5561,11 @@
                   "dietary": [],
                   "allergens": [
                     "celery",
-                    "milk",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Creamy mash potato",
-                  "description": null,
-                  "category": "Side dish",
-                  "price": {
-                    "amount": 0.95,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.95",
-                  "dietary": [],
-                  "allergens": [
-                    "milk"
-                  ]
-                },
-                {
-                  "name": "Cauliflower florets with house dressing",
+                  "name": "Slightly steamed spinach and cavolo nero with house dressing",
                   "description": null,
                   "category": "Side dish",
                   "price": {
@@ -5765,95 +5579,7 @@
                   ]
                 },
                 {
-                  "name": "Roasted broccoli with house dressing",
-                  "description": null,
-                  "category": "Side dish",
-                  "price": {
-                    "amount": 0.95,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.95",
-                  "dietary": [],
-                  "allergens": [
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Apple blackberry crumble with custard",
-                  "description": null,
-                  "category": "Hot dessert",
-                  "price": {
-                    "amount": 1.55,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£1.55",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten",
-                    "milk"
-                  ]
-                }
-              ],
-              "service": null,
-              "note": null
-            },
-            {
-              "name": "Dinner",
-              "items": [
-                {
-                  "name": "Vegan buttermilk style chicken burgers with coleslaw and burger garnish",
-                  "description": null,
-                  "category": "Plant Based",
-                  "price": {
-                    "amount": 2.9,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£2.90",
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": [
-                    "gluten",
-                    "mustard",
-                    "soya",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Grilled Cajun chicken thighs",
-                  "description": null,
-                  "category": "Meat/Fish",
-                  "price": {
-                    "amount": 3.6,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£3.60",
-                  "dietary": [],
-                  "allergens": [
-                    "celery",
-                    "mustard",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Pasta alfredo with British cheeses",
-                  "description": null,
-                  "category": "Pasta",
-                  "price": {
-                    "amount": 2.2,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£2.20",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten",
-                    "milk",
-                    "sulphites"
-                  ]
-                },
-                {
-                  "name": "Green beans with house dressing and fresh herbs",
+                  "name": "Aromatic rice",
                   "description": null,
                   "category": "Side dish",
                   "price": {
@@ -5881,7 +5607,20 @@
                   ]
                 },
                 {
-                  "name": "Grilled plum tomatoes and flat mushrooms",
+                  "name": "(For Chilli) Tortilla chips, guacamole and sour cream",
+                  "description": null,
+                  "category": "Side dish",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "milk",
+                    "soya",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Mini corn on the cob",
                   "description": null,
                   "category": "Side dish",
                   "price": {
@@ -5892,20 +5631,6 @@
                   "dietary": [],
                   "allergens": [
                     "sulphites"
-                  ]
-                },
-                {
-                  "name": "Skin on fries",
-                  "description": null,
-                  "category": "Side dish",
-                  "price": {
-                    "amount": 0.95,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£0.95",
-                  "dietary": [],
-                  "allergens": [
-                    "gluten"
                   ]
                 }
               ],
