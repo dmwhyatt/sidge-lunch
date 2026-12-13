@@ -71,16 +71,16 @@
     },
     "newnham": {
       "source_url": "https://newn.cam.ac.uk/todays-menu",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: no .menu-day-container on page",
       "updated_at": "2026-12-13T05:36:27+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
     },
     "darwin": {
       "source_url": "https://www.darwin.cam.ac.uk/dine/weekly-menu/",
-      "status": "error",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.darwin.cam.ac.uk', port=443): Max retries exceeded with url: /dine/weekly-menu/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.darwin.cam.ac.uk', port=443) at 0x7d3176492540>, 'Connection to www.darwin.cam.ac.uk timed out. (connect timeout=20)'))",
+      "status": "ok",
+      "error": null,
       "updated_at": "2026-12-12T06:01:10+00:00",
       "content_hash": "e9e52ddcf387a6f6",
       "days": [
@@ -3837,7 +3837,7 @@
     "robinson": {
       "source_url": "https://www.robinson.cam.ac.uk/college-life/garden-restaurant-menu",
       "status": "error",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.robinson.cam.ac.uk', port=443): Max retries exceeded with url: /college-life/garden-restaurant-menu (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.robinson.cam.ac.uk', port=443) at 0x7d31764931d0>, 'Connection to www.robinson.cam.ac.uk timed out. (connect timeout=20)'))",
+      "error": "ValueError: no menu columns on page",
       "updated_at": "2026-12-11T06:01:00+00:00",
       "content_hash": "970df21072f78a5d",
       "days": []
