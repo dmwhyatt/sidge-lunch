@@ -71,8 +71,8 @@
     },
     "newnham": {
       "source_url": "https://newn.cam.ac.uk/todays-menu",
-      "status": "error",
-      "error": "ValueError: no .menu-day-container on page",
+      "status": "ok",
+      "error": null,
       "updated_at": "2026-12-13T05:36:27+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
@@ -3836,11 +3836,80 @@
     },
     "robinson": {
       "source_url": "https://www.robinson.cam.ac.uk/college-life/garden-restaurant-menu",
-      "status": "error",
-      "error": "ValueError: no menu columns on page",
-      "updated_at": "2026-12-11T06:01:00+00:00",
-      "content_hash": "970df21072f78a5d",
-      "days": []
+      "status": "ok",
+      "error": null,
+      "updated_at": "2026-12-13T19:51:36+00:00",
+      "content_hash": "b8c4afc543d18879",
+      "days": [
+        {
+          "date": "2026-12-14",
+          "meals": [
+            {
+              "name": "Lunch",
+              "items": [
+                {
+                  "name": "Pumpkin, pepper and mushroom bolognaise with spaghetti",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "celery",
+                    "gluten",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Spaghetti Bolognese",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "celery",
+                    "gluten",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Buffalo chicken thighs, Texan style slaw and ranch sauce",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "eggs",
+                    "milk",
+                    "mustard",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Meat feast pizza with mozzarella",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
+                }
+              ],
+              "service": null,
+              "note": "The Conference period lunch arrangements apply. A fixed price of £8.80 / £11.35 includes: One main course dish plus two portions from the following - Potato, Vegetable, Salad Portion (Not Side Salad) One Dessert OR Cheese option One fruit juice One roll and butter The first given price is for Robinson College members only, the second price is available to Non-Members."
+            }
+          ]
+        }
+      ]
     },
     "churchill": {
       "source_url": "https://www.chu.cam.ac.uk/about/campus/dining-at-college/lunch-and-dinner-menu/",
