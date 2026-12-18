@@ -3132,7 +3132,7 @@
     "jesus": {
       "source_url": "https://www.jesus.cam.ac.uk/college/life-jesus/food-and-drink/cafeteria-lunch-menu",
       "status": "error",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='apps.jesus.cam.ac.uk', port=443): Max retries exceeded with url: /foodmenuview/digiboard.php?event_id=1&date=2026-12-18 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apps.jesus.cam.ac.uk', port=443) at 0x7f2302e9ca70>, 'Connection to apps.jesus.cam.ac.uk timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='apps.jesus.cam.ac.uk', port=443): Max retries exceeded with url: /foodmenuview/digiboard.php?event_id=1&date=2026-12-18 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apps.jesus.cam.ac.uk', port=443) at 0x7f08d4794800>, 'Connection to apps.jesus.cam.ac.uk timed out. (connect timeout=20)'))",
       "updated_at": "2026-12-17T03:13:52+00:00",
       "content_hash": "c77655c2ec328daf",
       "days": []
