@@ -80,8 +80,8 @@
     },
     "newnham": {
       "source_url": "https://newn.cam.ac.uk/todays-menu",
-      "status": "error",
-      "error": "ValueError: no .menu-day-container on page",
+      "status": "ok",
+      "error": null,
       "updated_at": "2026-12-18T06:00:41+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
@@ -3319,7 +3319,7 @@
     "corpus": {
       "source_url": "https://www.corpus.cam.ac.uk/foodmenu/",
       "status": "error",
-      "error": "ValueError: no menu date on page",
+      "error": "ValueError: no menu tables on page",
       "updated_at": "2026-12-18T06:00:41+00:00",
       "content_hash": "bd6a69c9db440600",
       "days": []
