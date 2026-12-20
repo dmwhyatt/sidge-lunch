@@ -3417,11 +3417,64 @@
     },
     "robinson": {
       "source_url": "https://www.robinson.cam.ac.uk/college-life/garden-restaurant-menu",
-      "status": "error",
-      "error": "ValueError: no menu columns on page",
-      "updated_at": "2026-12-18T06:00:41+00:00",
-      "content_hash": "82453b44298e5ed6",
-      "days": []
+      "status": "ok",
+      "error": null,
+      "updated_at": "2026-12-20T23:29:45+00:00",
+      "content_hash": "884bbcdc8f8f06ce",
+      "days": [
+        {
+          "date": "2026-12-21",
+          "meals": [
+            {
+              "name": "Lunch",
+              "items": [
+                {
+                  "name": "Assorted filled ravioli and tortelloni in a arrabiatta sauce",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "eggs",
+                    "gluten",
+                    "milk"
+                  ]
+                },
+                {
+                  "name": "Stir fry jerk pork with vegetables and Caribbean rice",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "soya",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Lamb, minted root vegetable and redcurrant casserole with herb cous cous",
+                  "description": null,
+                  "category": "Main Courses",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "celery",
+                    "gluten",
+                    "sulphites"
+                  ]
+                }
+              ],
+              "service": null,
+              "note": "The Conference period lunch arrangements apply. A fixed price of £9.24 / £11.76 includes: One main course dish plus two portions from the following - Potato, Vegetable, Salad Portion (Not Side Salad) One Dessert OR Cheese option One fruit juice One roll and butter The first given price is for Robinson College members only, the second price is available to Non-Members."
+            }
+          ]
+        }
+      ]
     },
     "churchill": {
       "source_url": "https://www.chu.cam.ac.uk/about/campus/dining-at-college/lunch-and-dinner-menu/",
