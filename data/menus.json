@@ -4,11 +4,11 @@
       "source_url": "https://www.sel.cam.ac.uk/current-members/hall-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-19T06:30:46+00:00",
-      "content_hash": "1f648fb0fd95d28d",
+      "updated_at": "2026-12-20T01:53:35+00:00",
+      "content_hash": "d33650e1e980e55d",
       "days": [
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "meals": [
             {
               "name": "Lunch",
@@ -16,15 +16,6 @@
                 {
                   "name": "Sides",
                   "description": "Breakfast 7:45am – 9:30am",
-                  "category": "Sides",
-                  "price": null,
-                  "price_text": null,
-                  "dietary": [],
-                  "allergens": []
-                },
-                {
-                  "name": "Sides",
-                  "description": "Lunch 12:00pm – 1:30pm",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -39,19 +30,16 @@
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Fishless burger",
+                  "name": "Vegetarian Pizza",
                   "description": null,
                   "category": null,
                   "price": null,
                   "price_text": null,
-                  "dietary": [
-                    "vegan",
-                    "vegetarian"
-                  ],
+                  "dietary": [],
                   "allergens": []
                 },
                 {
-                  "name": "Beef burger",
+                  "name": "Beef Stroganoff",
                   "description": null,
                   "category": null,
                   "price": null,
@@ -63,7 +51,7 @@
                 },
                 {
                   "name": "Sides",
-                  "description": "Fries, dirty bean rice, spicy roast new potatoes, roasted Mediterranean vegetables, sweetcorn",
+                  "description": "Fries, new potatoes, rosemary-roasted potatoes, broccoli, diced carrots, roasted root vegetables",
                   "category": "Sides",
                   "price": null,
                   "price_text": null,
@@ -3117,17 +3105,17 @@
       "source_url": "https://www.jesus.cam.ac.uk/college/life-jesus/food-and-drink/cafeteria-lunch-menu",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-19T06:30:46+00:00",
-      "content_hash": "4937a33d8c1c89e1",
+      "updated_at": "2026-12-20T01:53:35+00:00",
+      "content_hash": "5dfd49f4e8983935",
       "days": [
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "meals": [
             {
               "name": "Dinner",
               "items": [
                 {
-                  "name": "Southern fried Quorn",
+                  "name": "Red lentil and root vegetable wellington with vegan gravy",
                   "description": null,
                   "category": "Vegan dish",
                   "price": {
@@ -3141,13 +3129,13 @@
                     "vegetarian"
                   ],
                   "allergens": [
-                    "celery",
                     "gluten",
+                    "soya",
                     "sulphites"
                   ]
                 },
                 {
-                  "name": "Southern fried chicken",
+                  "name": "Roast pork with cider gravy",
                   "description": null,
                   "category": "Main course",
                   "price": {
@@ -3156,11 +3144,10 @@
                   },
                   "price_text": "£4.00",
                   "dietary": [
-                    "halal"
+                    "gluten-free"
                   ],
                   "allergens": [
                     "celery",
-                    "gluten",
                     "sulphites"
                   ]
                 },
@@ -3182,7 +3169,7 @@
                   "allergens": []
                 },
                 {
-                  "name": "Salami Pizza",
+                  "name": "Margherita pizza",
                   "description": null,
                   "category": "Pizza/Pasta/Jacket potato of the day",
                   "price": {
@@ -3190,15 +3177,18 @@
                     "currency": "GBP"
                   },
                   "price_text": "£2.90",
-                  "dietary": [],
+                  "dietary": [
+                    "halal",
+                    "vegetarian"
+                  ],
                   "allergens": [
-                    "celery",
                     "gluten",
-                    "milk"
+                    "milk",
+                    "sulphites"
                   ]
                 },
                 {
-                  "name": "Corn on the cob",
+                  "name": "Cauliflower cheese",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -3207,15 +3197,36 @@
                   },
                   "price_text": "£1.10",
                   "dietary": [
-                    "gluten-free",
+                    "halal",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "celery",
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast potato",
+                  "description": null,
+                  "category": "Side",
+                  "price": {
+                    "amount": 1.1,
+                    "currency": "GBP"
+                  },
+                  "price_text": "£1.10",
+                  "dietary": [
                     "halal",
                     "vegan",
                     "vegetarian"
                   ],
-                  "allergens": []
+                  "allergens": [
+                    "gluten"
+                  ]
                 },
                 {
-                  "name": "Fries",
+                  "name": "Roast root vegetable",
                   "description": null,
                   "category": "Side",
                   "price": {
@@ -3234,24 +3245,7 @@
                   ]
                 },
                 {
-                  "name": "Stealth Fries",
-                  "description": null,
-                  "category": "Side",
-                  "price": {
-                    "amount": 1.1,
-                    "currency": "GBP"
-                  },
-                  "price_text": "£1.10",
-                  "dietary": [
-                    "gluten-free",
-                    "halal",
-                    "vegan",
-                    "vegetarian"
-                  ],
-                  "allergens": []
-                },
-                {
-                  "name": "Chef choice dessert",
+                  "name": "Sticky toffee pudding with Toffee Sauce",
                   "description": null,
                   "category": "Dessert",
                   "price": {
@@ -3259,8 +3253,16 @@
                     "currency": "GBP"
                   },
                   "price_text": "£1.80",
-                  "dietary": [],
-                  "allergens": []
+                  "dietary": [
+                    "halal",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "eggs",
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
                 }
               ],
               "service": null,
@@ -3274,23 +3276,136 @@
       "source_url": "https://menu.joh.cam/today",
       "status": "ok",
       "error": null,
-      "updated_at": "2026-12-19T06:00:56+00:00",
-      "content_hash": "933a221e259602bc",
+      "updated_at": "2026-12-20T01:53:35+00:00",
+      "content_hash": "66e6ba0727e2eeb0",
       "days": [
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "meals": [
             {
-              "name": "Brunch",
+              "name": "Lunch",
               "items": [
                 {
-                  "name": "Brunch: Sausage, Bacon, Baked Beans, Hash Browns, Mushrooms, Fried Eggs, grilled tomato, black pudding, scrambled egg, veggie sausages and veggie grills",
+                  "name": "Root vegetable, pearl barley and kale broth",
                   "description": null,
                   "category": "Starter",
                   "price": null,
                   "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "celery",
+                    "gluten",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Mixed vegetable pakora, saag aloo",
+                  "description": null,
+                  "category": "Mains",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "mustard",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Vegetarian Cumberland sausage toad in the hole, creamy peppercorn sauce",
+                  "description": null,
+                  "category": "Mains",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "celery",
+                    "eggs",
+                    "gluten",
+                    "milk",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Glazed gammon with fruit chutney and gravy",
+                  "description": null,
+                  "category": "Mains",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "celery",
+                    "mustard",
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Roast potatoes",
+                  "description": null,
+                  "category": "Sides",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "sulphites"
+                  ]
+                },
+                {
+                  "name": "Cauliflower gratin",
+                  "description": null,
+                  "category": "Sides",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "milk"
+                  ]
+                },
+                {
+                  "name": "Vegetable medley",
+                  "description": null,
+                  "category": "Sides",
+                  "price": null,
+                  "price_text": null,
                   "dietary": [],
                   "allergens": []
+                },
+                {
+                  "name": "Vegan blueberry galette with lemon cream cheese",
+                  "description": null,
+                  "category": "Dessert",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [
+                    "vegan",
+                    "vegetarian"
+                  ],
+                  "allergens": [
+                    "gluten",
+                    "soya"
+                  ]
+                },
+                {
+                  "name": "Chocolate and orange semolina tart",
+                  "description": null,
+                  "category": "Dessert",
+                  "price": null,
+                  "price_text": null,
+                  "dietary": [],
+                  "allergens": [
+                    "eggs",
+                    "gluten",
+                    "milk",
+                    "soya"
+                  ]
                 }
               ],
               "service": null,
