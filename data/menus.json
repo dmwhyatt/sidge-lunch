@@ -4486,8 +4486,8 @@
     },
     "west-hub": {
       "source_url": "https://www.catering.admin.cam.ac.uk/cafes/west-hub-canteen",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: no 'Week commencing' date on page",
       "updated_at": "2026-12-19T06:00:56+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
