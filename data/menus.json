@@ -2,8 +2,8 @@
   "vendors": {
     "selwyn": {
       "source_url": "https://www.sel.cam.ac.uk/current-members/hall-menu",
-      "status": "error",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.sel.cam.ac.uk', port=443): Max retries exceeded with url: /current-members/hall-menu (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sel.cam.ac.uk', port=443) at 0x7f167fdfbe90>, 'Connection to www.sel.cam.ac.uk timed out. (connect timeout=20)'))",
+      "status": "ok",
+      "error": null,
       "updated_at": "2026-12-24T00:17:11+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
@@ -824,8 +824,8 @@
     },
     "queens": {
       "source_url": "https://www.queens.cam.ac.uk/life-at-queens/catering/dining-hall/weekly-menu/",
-      "status": "error",
-      "error": "BotCheck: SiteGround CAPTCHA served instead of https://www.queens.cam.ac.uk/life-at-queens/catering/dining-hall/weekly-menu/; not worked around",
+      "status": "ok",
+      "error": null,
       "updated_at": "2026-12-21T06:30:40+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
@@ -3475,7 +3475,7 @@
     "robinson": {
       "source_url": "https://www.robinson.cam.ac.uk/college-life/garden-restaurant-menu",
       "status": "error",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.robinson.cam.ac.uk', port=443): Max retries exceeded with url: /college-life/garden-restaurant-menu (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.robinson.cam.ac.uk', port=443) at 0x7f167f8eddc0>, 'Connection to www.robinson.cam.ac.uk timed out. (connect timeout=20)'))",
+      "error": "ValueError: no menu columns on page",
       "updated_at": "2026-12-20T23:29:45+00:00",
       "content_hash": "884bbcdc8f8f06ce",
       "days": []
