@@ -10,8 +10,8 @@
     },
     "newnham": {
       "source_url": "https://newn.cam.ac.uk/todays-menu",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: no .menu-day-container on page",
       "updated_at": "2026-12-18T06:00:41+00:00",
       "content_hash": "4f53cda18c2baa0c",
       "days": []
@@ -34,8 +34,8 @@
     },
     "wolfson": {
       "source_url": "https://www.wolfson.cam.ac.uk/food/cafeteria-menus",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: no days on the cafeteria menu",
       "updated_at": "2026-12-23T03:18:26+00:00",
       "content_hash": "8bb67dd5ca545a45",
       "days": [
@@ -2442,7 +2442,7 @@
     "corpus": {
       "source_url": "https://www.corpus.cam.ac.uk/foodmenu/",
       "status": "error",
-      "error": "ValueError: no menu tables on page",
+      "error": "ValueError: no menu date on page",
       "updated_at": "2026-12-18T06:00:41+00:00",
       "content_hash": "bd6a69c9db440600",
       "days": []
